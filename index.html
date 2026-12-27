@@ -1,15 +1,295 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Soroush Yeganeh — Senior Product Designer</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YESOROUSH — فراتر از UI؛ فرمون دست UX استراتژیه</title>
+<meta name="description" content="طراحی استراتژیک و منطقی محصول و گرافیک، کنار تیم شما. فراتر از UI؛ فرمون دست UX استراتژیه.">
+<link rel="alternate" hreflang="fa" href="https://yesoroush.github.io/">
+<link rel="alternate" hreflang="en" href="https://yesoroush.github.io/en.html">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/shabnam-font/5.0.1/font-face.css">
+<style>
+:root{--bg:#0F0F0F;--card:rgba(255,255,255,.04);--border:#26313F;--text:#fff;--muted:#B9C2CF;
+--blue:#3A66F0;--teal:#14C8B4;--grad:linear-gradient(90deg,var(--blue),var(--teal));--r:20px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Shabnam,Tahoma,sans-serif;font-size:17px;line-height:1.9;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='43' height='43'%3E%3Cpath d='M21 16v10M16 21h10' stroke='%23333' stroke-width='1'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}
+.container{max-width:1240px;margin:0 auto;padding-inline:40px}
+section{padding:60px 0}
+h2{font-size:40px;font-weight:700;line-height:1.3}
+.btn{display:inline-block;background:var(--grad);color:#fff;font-weight:700;padding:14px 36px;border-radius:999px;
+box-shadow:0 8px 32px rgba(20,200,180,.25);transition:all .25s ease;border:0;cursor:pointer;font-family:inherit;font-size:16px}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.btn:active{transform:none;filter:brightness(.94)}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.logo{font-weight:800;font-size:24px;letter-spacing:1px;background:var(--grad);
+-webkit-background-clip:text;background-clip:text;color:transparent;direction:ltr}
+header{position:sticky;top:0;z-index:50;background:rgba(15,15,15,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+.header-in{display:flex;align-items:center;gap:32px;height:76px}
+nav{display:flex;gap:32px;margin-inline-start:24px}
+nav a{font-size:16px;font-weight:500;transition:all .25s ease}
+nav a:hover{color:var(--teal)}
+.header-end{margin-inline-start:auto;display:flex;align-items:center;gap:20px}
+.header-end .btn{padding:10px 22px;font-size:15px}
+.lang{color:var(--muted);font-weight:600}
+.menu-btn{display:none;background:none;border:1px solid var(--border);border-radius:12px;color:#fff;
+width:48px;height:48px;font-size:20px;cursor:pointer}
+.hero{position:relative;text-align:center;padding:110px 0 40px;overflow:hidden}
+.hero-shapes{position:absolute;inset:0;pointer-events:none;z-index:0}
+.hero-shapes span{position:absolute;font-size:150px;font-weight:800;color:transparent;
+-webkit-text-stroke:1px rgba(58,102,240,.28);opacity:.5;line-height:1}
+.hero-shapes span:nth-child(even){-webkit-text-stroke-color:rgba(20,200,180,.28)}
+.hero-in{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:28px}
+.hero .logo{font-size:56px}
+.hero h1{font-size:56px;font-weight:800;line-height:1.35;max-width:900px}
+.hero p{color:var(--muted);font-size:18px;max-width:720px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:28px;min-height:380px;transition:border-color .25s ease}
+.card:hover{border-color:rgba(20,200,180,.55)}
+.card .art{border:1px solid var(--border);border-radius:14px;background:#121822;aspect-ratio:4/3;
+display:flex;align-items:center;justify-content:center;margin-bottom:24px;overflow:hidden}
+.card h3{font-size:24px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:16px}
+.about{display:grid;grid-template-columns:55% 45%;gap:64px;align-items:center}
+.about p{color:var(--muted);font-size:18px;margin:24px 0 32px;max-width:600px}
+.photo{width:min(420px,100%);aspect-ratio:1;border-radius:50%;margin-inline:auto;position:relative;
+background:radial-gradient(circle at 50% 35%,#22344a,#141d29 70%);border:2px solid var(--teal);
+display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.big-card{background:var(--card);border:1px solid var(--border);border-radius:28px;padding:48px;
+display:grid;grid-template-columns:42% 58%;gap:48px}
+.eyebrow{color:var(--teal);font-weight:700;font-size:15px;margin-bottom:12px}
+.big-card p.lead{color:var(--muted);margin:20px 0 32px;max-width:440px}
+.rows{display:flex;flex-direction:column;gap:16px}
+.row{display:flex;align-items:center;gap:20px;background:rgba(255,255,255,.03);border:1px solid var(--border);
+border-radius:16px;padding:18px 24px;transition:all .25s ease}
+.row:hover{background:rgba(255,255,255,.06)}
+.row .cover{width:76px;height:76px;border-radius:14px;flex:none}
+.row h3{font-size:20px;line-height:1.5}
+.row .why{color:var(--muted);font-size:15px}
+.row .mins{color:var(--muted);font-size:14px}
+.arrow{margin-inline-start:auto;width:40px;height:40px;flex:none;border:1px solid var(--border);border-radius:50%;
+display:flex;align-items:center;justify-content:center;color:var(--muted);transition:all .25s ease}
+[dir=rtl] .arrow svg{transform:scaleX(-1)}
+.row:hover .arrow,.pf:hover .arrow{background:var(--grad);color:#fff;border-color:transparent}
+.sec-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:40px;gap:24px}
+.more{font-weight:600;display:flex;align-items:center;gap:10px}
+.more .arrow{margin:0;width:32px;height:32px}
+.pf-grid{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:284px;gap:24px}
+.pf{border:1px solid var(--border);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;background:#161616}
+.pf.big{grid-row:span 2}
+.pf .img{flex:1;position:relative;overflow:hidden}
+.pf .img svg{position:absolute;inset:0;width:100%;height:100%;transition:transform .4s ease}
+.pf:hover .img svg{transform:scale(1.03)}
+.pf .cap{height:64px;display:flex;align-items:center;justify-content:space-between;padding-inline:24px;background:#161616}
+.pf .cap b{font-size:18px}
+.timeline{max-width:760px;border-inline-start:2px solid rgba(20,200,180,.35);padding-inline-start:40px;
+display:flex;flex-direction:column;gap:48px}
+.tl-item{position:relative}
+.tl-item::before{content:"";position:absolute;inset-inline-start:-47px;top:10px;width:12px;height:12px;
+border-radius:50%;background:var(--bg);border:2px solid var(--teal)}
+.tl-item.now::before{background:var(--teal)}
+.tl-item time{font-size:15px;color:var(--muted)}
+.tl-item.now time{color:var(--teal);font-weight:700}
+.tl-item h3{font-size:24px;margin:4px 0}
+.tl-item p{color:var(--muted);font-size:16px}
+.tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.tags span{border:1px solid var(--border);border-radius:999px;padding:4px 14px;font-size:13px;color:var(--muted);direction:ltr}
+.cred{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.cred .card{min-height:300px;display:flex;flex-direction:column}
+.cred h3{font-size:22px}
+.cred .kind{color:var(--teal);font-size:20px;font-weight:700;margin:6px 0}
+.cred p{color:var(--muted);font-size:15px}
+.cred .src{margin-top:auto;border-top:1px solid var(--border);padding-top:16px;display:flex;
+align-items:center;justify-content:space-between;color:var(--muted);font-size:15px}
+.cred .arrow{margin:0;width:32px;height:32px}
+.faq{display:grid;grid-template-columns:38% 62%;gap:56px;align-items:start}
+.acc{display:flex;flex-direction:column;gap:14px}
+.acc-item{background:rgba(255,255,255,.03);border:1px solid var(--border);border-radius:16px}
+.acc-item button{width:100%;background:none;border:0;color:#fff;font-family:inherit;font-size:19px;font-weight:600;
+display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 24px;cursor:pointer;text-align:start;min-height:56px}
+.acc-item .icon{width:36px;height:36px;flex:none;border:1px solid var(--border);border-radius:50%;
+display:flex;align-items:center;justify-content:center;color:var(--teal);font-size:20px}
+.acc-item .ans{display:none;padding:0 24px 24px;color:var(--muted);font-size:16px;line-height:1.95}
+.acc-item.open .ans{display:block}
+.contact .big-card{grid-template-columns:45% 55%}
+.route .ic{width:48px;height:48px;flex:none;border-radius:50%;background:#222a36;display:flex;align-items:center;justify-content:center;font-size:20px}
+.route.pref{border-color:var(--teal);background:rgba(20,200,180,.07)}
+.route.pref .ic{background:var(--teal);color:#0a1414}
+.route h3{font-size:19px}
+.route .why{color:var(--muted);font-size:14px}
+.route.pref .why{color:var(--teal)}
+.socials{display:flex;gap:16px;margin-top:36px}
+.socials a{width:44px;height:44px;border:1px solid var(--border);border-radius:50%;display:flex;
+align-items:center;justify-content:center;color:var(--muted);font-size:13px;font-weight:700;direction:ltr;transition:all .25s ease}
+.socials a:hover{color:var(--teal);border-color:var(--teal)}
+footer{border-top:1px solid var(--border);padding:44px 0 36px;margin-top:40px}
+.footer-in{display:flex;align-items:center;gap:32px;flex-wrap:wrap}
+.copy{text-align:center;color:var(--muted);font-size:14px;margin-top:32px}
+@media(max-width:1024px){
+ .grid4{grid-template-columns:1fr 1fr}
+ .big-card,.contact .big-card,.faq{grid-template-columns:1fr}
+ .cred{grid-template-columns:1fr 1fr}
+ nav{display:none}
+ .menu-btn{display:block}
+ nav.open{display:flex;position:absolute;top:76px;inset-inline:0;flex-direction:column;gap:0;
+  background:rgba(15,15,15,.97);padding:16px 40px 24px;border-bottom:1px solid var(--border)}
+ nav.open a{padding:12px 0}
+}
+@media(max-width:640px){
+ .container{padding-inline:20px}
+ section{padding:44px 0}
+ h2{font-size:27px}
+ .hero{padding:64px 0 24px}
+ .hero .logo{font-size:38px}
+ .hero h1{font-size:32px}
+ .hero p{font-size:16px}
+ .hero .btn{width:100%;text-align:center}
+ .grid4,.cred{grid-template-columns:1fr}
+ .about{grid-template-columns:1fr;gap:32px}
+ .photo{width:240px;order:-1}
+ .big-card{padding:24px}
+ .pf-grid{grid-template-columns:1fr 1fr;grid-auto-rows:220px}
+ .pf.big{grid-column:1/-1;grid-row:auto;height:320px}
+ .sec-head{flex-direction:column;align-items:flex-start}
+ .header-end .btn{display:none}
+}
+</style>
 </head>
-<body>
-<main>
-<h1>Soroush Yeganeh</h1>
-<p>Senior Product Designer</p>
-<p>در حال ساخت</p>
-</main>
+<body id="home">
+<header><div class="container header-in">
+<a class="logo" href="#home">YESOROUSH</a>
+<button class="menu-btn" aria-label="Menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+<nav><a href="#home">صفحه اصلی</a><a href="#articles">مقالات</a><a href="#portfolio">نمونه‌کارها</a><a href="#contact">راه‌های ارتباطی</a><a href="#about">درباره ما</a></nav>
+<div class="header-end">
+<a class="lang" href="en.html">EN</a>
+<a class="btn" href="https://t.me/+989965766052" target="_blank" rel="noopener">ارتباط سریع در تلگرام</a>
+</div></div></header>
+
+<section class="hero"><div class="hero-shapes" aria-hidden="true"><span style="top:4%;inset-inline-start:2%">Y</span><span style="top:38%;inset-inline-start:6%">E</span><span style="bottom:2%;inset-inline-start:1%">S</span><span style="top:2%;inset-inline-end:8%">O</span><span style="top:34%;inset-inline-end:2%">R</span><span style="bottom:4%;inset-inline-end:6%">O</span><span style="top:0;inset-inline-start:24%">U</span><span style="top:0;inset-inline-end:26%">S</span><span style="bottom:0;inset-inline-start:44%">H</span></div>
+<div class="container hero-in">
+<div class="logo">YESOROUSH</div>
+<h1>فراتر از UI؛ فرمون دست UX استراتژیه</h1>
+<p>کنارتون هستیم تا یه محصول ساده و مطمئن بسازید که مشتریتون توش راحت راهش رو پیدا کنه و با خیال راحت جلو بره. با طراحی استراتژیک و منطقی، قدم‌به‌قدم همراهتونیم تا به نتیجه‌ای واقعی برسید که هم خودتون دوستش داشته باشید، هم مشتریتون.</p>
+<a class="btn" href="#contact">شروع گفتگو</a>
+</div></section>
+
+<section><div class="container"><div class="grid4"><article class="card"><div class="art"><svg width="220" height="150" viewBox="0 0 220 150" fill="none">
+        <path d="M190 125 L140 70 L80 90 L35 30" stroke="#14C8B4" stroke-width="3"/>
+        <circle cx="190" cy="125" r="7" fill="#0F0F0F" stroke="#14C8B4" stroke-width="3"/>
+        <circle cx="140" cy="70" r="7" fill="#0F0F0F" stroke="#14C8B4" stroke-width="3"/>
+        <circle cx="80" cy="90" r="7" fill="#0F0F0F" stroke="#14C8B4" stroke-width="3"/>
+        <circle cx="35" cy="30" r="8" fill="#14C8B4"/></svg></div><h3>مسیر روشنه.</h3><p>از اول می‌دونید قدم بعدی چیه.</p></article><article class="card"><div class="art"><svg width="220" height="150" viewBox="0 0 220 150"><rect x="25" y="18" width="170" height="34" rx="10" fill="#181e28"
+            stroke="#26313F" stroke-width="1"/>
+            <circle cx="172" cy="35" r="8" fill="none" stroke="#B9C2CF" stroke-width="2"/>
+            
+            <rect x="42" y="31" width="100" height="8" rx="4" fill="#5a697d"/><rect x="25" y="60" width="170" height="34" rx="10" fill="#123a38"
+            stroke="#14C8B4" stroke-width="2"/>
+            <circle cx="172" cy="77" r="8" fill="none" stroke="#14C8B4" stroke-width="2"/>
+            <circle cx="172" cy="77" r="4" fill="#14C8B4"/>
+            <rect x="42" y="73" width="100" height="8" rx="4" fill="#5a697d"/><rect x="25" y="102" width="170" height="34" rx="10" fill="#181e28"
+            stroke="#26313F" stroke-width="1"/>
+            <circle cx="172" cy="119" r="8" fill="none" stroke="#B9C2CF" stroke-width="2"/>
+            
+            <rect x="42" y="115" width="100" height="8" rx="4" fill="#5a697d"/></svg></div><h3>تصمیم با شماست.</h3><p>گزینه‌ها روشنن، انتخاب با شما.</p></article><article class="card"><div class="art"><svg width="220" height="150" viewBox="0 0 220 150" fill="none">
+        <rect x="25" y="18" width="170" height="114" rx="8" stroke="#5a697d" stroke-width="2"/>
+        <path d="M25 48h170" stroke="#5a697d" stroke-width="2"/>
+        <rect x="118" y="64" width="58" height="48" rx="6" stroke="#14C8B4" stroke-width="2"/>
+        <path d="M42 76h58M42 96h42" stroke="#5a697d" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="184" cy="58" r="11" fill="#14C8B4"/>
+        <text x="184" y="63" text-anchor="middle" font-size="13" font-weight="bold" fill="#0a1414">1</text></svg></div><h3>هر طراحی، یه دلیل.</h3><p>نه سلیقه، نه ترند.</p></article><article class="card"><div class="art"><svg width="220" height="150" viewBox="0 0 220 150"><rect x="178" y="94" width="24" height="34" rx="5" fill="#2c5a6e"/><rect x="140" y="72" width="24" height="56" rx="5" fill="#2c5a6e"/><rect x="102" y="50" width="24" height="78" rx="5" fill="#2c5a6e"/><rect x="64" y="28" width="24" height="100" rx="5" fill="#2c5a6e"/><rect x="26" y="6" width="24" height="122" rx="5" fill="#14C8B4"/><path d="M20 128h185" stroke="#5a697d" stroke-width="2"/></svg></div><h3>نتیجه می‌مونه.</h3><p>بعد از تحویل هم کنارتونیم.</p></article></div></div></section>
+
+<section id="about"><div class="container about">
+<div><h2>سروش یگانه؛ هم‌مسیر روشن‌شدن محصول</h2><p>بنیان‌گذار YESOROUSH است؛ کنار تیم شما می‌ایستیم تا گزینه‌ها روشن شوند، تصمیم با شما بماند و محصول بدون بازکاری جلو برود.</p><a class="btn" href="#contact">با ما آشنا شوید</a></div>
+<div class="photo" role="img" aria-label="Soroush Yeganeh">
+<svg width="70%" viewBox="0 0 200 200"><circle cx="100" cy="72" r="42" fill="#344458"/>
+<path d="M14 200c8-52 44-78 86-78s78 26 86 78z" fill="#344458"/></svg></div>
+</div></section>
+
+<section id="articles"><div class="container"><div class="big-card">
+<div><div class="eyebrow">مقالات در Medium</div><h2>فکر ما را قبل از پروژه بخوانید.</h2>
+<p class="lead">مقاله‌ها نمونه‌کار منطقی و علمی‌اند؛ کاربر اول داخل سایت سه نمونه را می‌بیند، بعد با انتخاب خودش برای خواندن کامل به Medium می‌رود.</p><a class="btn" href="#articles">همه مقالات در Medium</a></div>
+<div class="rows"><a class="row" href="#articles"><span class="cover" style="background:linear-gradient(135deg,#102a46,#14C8B4)"></span><span><h3>چرا کاربر در محصول گم می‌شود؟</h3><span class="why">منطق تصمیم‌گیری ما را ببینید</span><br><span class="mins">۵ دقیقه مطالعه</span></span><span class="arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="row" href="#articles"><span class="cover" style="background:linear-gradient(135deg,#0a3c42,#3A66F0)"></span><span><h3>طراحی استراتژیک یعنی چه؟</h3><span class="why">از مسئله تا تصمیم، قدم‌به‌قدم</span><br><span class="mins">۷ دقیقه مطالعه</span></span><span class="arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="row" href="#articles"><span class="cover" style="background:linear-gradient(135deg,#281e50,#14C8B4)"></span><span><h3>اعتماد، قبل از خرید ساخته می‌شود</h3><span class="why">دلیل هر انتخاب در تجربه کاربر</span><br><span class="mins">۴ دقیقه مطالعه</span></span><span class="arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+</div></div></section>
+
+<section id="portfolio"><div class="container">
+<div class="sec-head"><h2>نمونه‌کارهای گرافیکی</h2>
+<a class="more" href="https://t.me/yesoroush_graphic" target="_blank" rel="noopener">بیشتر ببینید<span class="arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+<div class="pf-grid"><a class="pf big" href="https://t.me/yesoroush_graphic" target="_blank" rel="noopener"><span class="img"><svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+    <defs><linearGradient id="g0" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#102a46"/><stop offset="1" stop-color="#14C8B4" stop-opacity=".75"/></linearGradient></defs>
+    <rect width="400" height="400" fill="url(#g0)"/>
+    <circle cx="120" cy="210" r="105" fill="none" stroke="rgba(255,255,255,.55)"/>
+    <circle cx="235" cy="190" r="105" fill="none" stroke="rgba(255,255,255,.55)"/>
+    <circle cx="345" cy="225" r="105" fill="none" stroke="rgba(255,255,255,.55)"/></svg></span><span class="cap"><b>برندینگ</b><span class="arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></a><a class="pf" href="https://t.me/yesoroush_graphic" target="_blank" rel="noopener"><span class="img"><svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+    <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0a3c42"/><stop offset="1" stop-color="#14C8B4" stop-opacity=".75"/></linearGradient></defs>
+    <rect width="400" height="400" fill="url(#g1)"/>
+    <circle cx="120" cy="210" r="105" fill="none" stroke="rgba(255,255,255,.55)"/>
+    <circle cx="235" cy="190" r="105" fill="none" stroke="rgba(255,255,255,.55)"/>
+    <circle cx="345" cy="225" r="105" fill="none" stroke="rgba(255,255,255,.55)"/></svg></span><span class="cap"><b>هویت بصری</b><span class="arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></a><a class="pf" href="https://t.me/yesoroush_graphic" target="_blank" rel="noopener"><span class="img"><svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+    <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#281e50"/><stop offset="1" stop-color="#3A66F0" stop-opacity=".75"/></linearGradient></defs>
+    <rect width="400" height="400" fill="url(#g2)"/>
+    <circle cx="120" cy="210" r="105" fill="none" stroke="rgba(255,255,255,.55)"/>
+    <circle cx="235" cy="190" r="105" fill="none" stroke="rgba(255,255,255,.55)"/>
+    <circle cx="345" cy="225" r="105" fill="none" stroke="rgba(255,255,255,.55)"/></svg></span><span class="cap"><b>سوشال</b><span class="arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></a><a class="pf" href="https://t.me/yesoroush_graphic" target="_blank" rel="noopener"><span class="img"><svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+    <defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0c322c"/><stop offset="1" stop-color="#14C8B4" stop-opacity=".75"/></linearGradient></defs>
+    <rect width="400" height="400" fill="url(#g3)"/>
+    <circle cx="120" cy="210" r="105" fill="none" stroke="rgba(255,255,255,.55)"/>
+    <circle cx="235" cy="190" r="105" fill="none" stroke="rgba(255,255,255,.55)"/>
+    <circle cx="345" cy="225" r="105" fill="none" stroke="rgba(255,255,255,.55)"/></svg></span><span class="cap"><b>پوستر</b><span class="arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></a><a class="pf" href="https://t.me/yesoroush_graphic" target="_blank" rel="noopener"><span class="img"><svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+    <defs><linearGradient id="g4" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#1e2c5a"/><stop offset="1" stop-color="#3A66F0" stop-opacity=".75"/></linearGradient></defs>
+    <rect width="400" height="400" fill="url(#g4)"/>
+    <circle cx="120" cy="210" r="105" fill="none" stroke="rgba(255,255,255,.55)"/>
+    <circle cx="235" cy="190" r="105" fill="none" stroke="rgba(255,255,255,.55)"/>
+    <circle cx="345" cy="225" r="105" fill="none" stroke="rgba(255,255,255,.55)"/></svg></span><span class="cap"><b>بسته‌بندی</b><span class="arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></a></div>
+</div></section>
+
+<section><div class="container">
+<div class="sec-head"><h2>سوابق کاری</h2><a class="btn" href="#" download>دانلود رزومه</a></div>
+<div class="timeline"><div class="tl-item now"><time>اکنون</time><h3>بنیان‌گذار YESOROUSH</h3><p>طراحی استراتژیک و منطقی محصول و گرافیک، کنار تیم شما.</p><div class="tags"><span>UX Strategy</span><span>Product Design</span><span>Graphic Design</span></div></div><div class="tl-item"><time>۱۴۰۳</time><h3>طراح ارشد محصول، ToBTC</h3><p>طراحی محصول در تیم، از مسئله تا تصمیم و نتیجه.</p><div class="tags"><span>Product</span><span>UX/UI</span></div></div><div class="tl-item"><time>۱۳۹۹ تا ۱۴۰۳</time><h3>مهندسی کامپیوتر، دانشگاه تبریز</h3><p>پایه‌ی فنی برای تصمیم‌های طراحی قابل اجرا.</p><div class="tags"><span>Computer Engineering</span></div></div><div class="tl-item"><time>از ۱۳۹۷</time><h3>طراح محصول و گرافیست</h3><p>شروع مسیر طراحی؛ از گرافیک تا تجربه‌ی کاربر.</p><div class="tags"><span>Graphic Design</span><span>UX/UI</span></div></div></div>
+</div></section>
+
+<section><div class="container">
+<h2>اعتبار و تقدیر</h2><p style="color:var(--muted);margin:12px 0 40px">مستندات و تقدیرنامه‌های همکاری و فعالیت‌های حرفه‌ای</p>
+<div class="cred"><a class="card" href="https://lnkd.in/p/ewzJXnuj" target="_blank" rel="noopener"><h3>ToBTC</h3><div class="kind">توصیه‌نامه‌ی همکاری</div><p>مدیرعامل، مدیر محصول و منابع انسانی</p><div class="src"><span>LinkedIn</span><span class="arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a><a class="card" href="https://t.me/afrafileseller/64" target="_blank" rel="noopener"><h3>افرافایل</h3><div class="kind">تقدیر شرکت</div><p>سند منتشرشده‌ی تقدیر</p><div class="src"><span>Telegram</span><span class="arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a><a class="card" href="https://t.me/Computer_SCM/1739" target="_blank" rel="noopener"><h3>انجمن کامپیوتر دانشگاه تبریز</h3><div class="kind">مصاحبه</div><p>گفت‌وگوی منتشرشده با سروش یگانه</p><div class="src"><span>Telegram</span><span class="arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a></div>
+</div></section>
+
+<section><div class="container faq">
+<div><div class="eyebrow">سؤال‌های همکاری</div><h2>قبل از شروع، همه‌چیز روشن است.</h2>
+<p style="margin-top:32px"><a class="btn" href="#contact">سؤال دیگری دارید؟</a></p></div>
+<div class="acc"><div class="acc-item open"><button aria-expanded="true"><span>همکاری از کجا شروع می‌شود؟</span><span class="icon">−</span></button><div class="ans">متن جواب اینجا می‌آید و بعداً توسط سروش نهایی می‌شود؛ عددی و روشن، بدون شرط ساخته‌شده.</div></div><div class="acc-item"><button aria-expanded="false"><span>هزینه و پرداخت چطور است؟</span><span class="icon">+</span></button><div class="ans">متن جواب اینجا می‌آید و بعداً توسط سروش نهایی می‌شود؛ عددی و روشن، بدون شرط ساخته‌شده.</div></div><div class="acc-item"><button aria-expanded="false"><span>چند دور اصلاح داریم؟</span><span class="icon">+</span></button><div class="ans">متن جواب اینجا می‌آید و بعداً توسط سروش نهایی می‌شود؛ عددی و روشن، بدون شرط ساخته‌شده.</div></div><div class="acc-item"><button aria-expanded="false"><span>زمان‌بندی و تحویل چطور مشخص می‌شود؟</span><span class="icon">+</span></button><div class="ans">متن جواب اینجا می‌آید و بعداً توسط سروش نهایی می‌شود؛ عددی و روشن، بدون شرط ساخته‌شده.</div></div><div class="acc-item"><button aria-expanded="false"><span>اگر سلیقه‌مان با طراحی یکی نبود چه؟</span><span class="icon">+</span></button><div class="ans">متن جواب اینجا می‌آید و بعداً توسط سروش نهایی می‌شود؛ عددی و روشن، بدون شرط ساخته‌شده.</div></div><div class="acc-item"><button aria-expanded="false"><span>بعد از تحویل چه پشتیبانی‌ای داریم؟</span><span class="icon">+</span></button><div class="ans">متن جواب اینجا می‌آید و بعداً توسط سروش نهایی می‌شود؛ عددی و روشن، بدون شرط ساخته‌شده.</div></div></div>
+</div></section>
+
+<section id="contact" class="contact"><div class="container"><div class="big-card">
+<div><div class="eyebrow">شروع گفتگو</div><h2>هر وقت آماده بودید، ما اینجاییم.</h2>
+<p class="lead">بدون فشار و بدون تعهد؛ مسیر راحت خودتان را انتخاب کنید و فقط بگویید محصولتان کجا گیر کرده است. تصمیم با شماست.</p><div class="socials"><a href="#contact" aria-label="Instagram">I</a><a href="#contact" aria-label="LinkedIn">L</a><a href="#contact" aria-label="Medium">M</a><a href="#contact" aria-label="Behance">B</a><a href="#contact" aria-label="X">X</a></div></div>
+<div class="rows"><a class="row route pref" href="https://t.me/+989965766052" target="_blank" rel="noopener"><span class="ic">✈</span><span><h3>تلگرام</h3><span class="why">مسیر ترجیحی ما</span></span><span class="arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="row route" href="https://wa.me/989965766052" target="_blank" rel="noopener"><span class="ic">✆</span><span><h3>واتساپ</h3><span class="why">پیام سریع</span></span><span class="arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="row route" href="tel:+989965766052" target="_blank" rel="noopener"><span class="ic">ب</span><span><h3>بله</h3><span class="why">پیام‌رسان ایرانی</span></span><span class="arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="row route" href="mailto:yesoroushmail@gmail.com" target="_blank" rel="noopener"><span class="ic">✉</span><span><h3>ایمیل</h3><span class="why">yesoroushmail@gmail.com</span></span><span class="arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+</div></div></section>
+
+<footer><div class="container">
+<div class="footer-in"><a class="logo" href="#home">YESOROUSH</a><nav style="display:flex"><a href="#home">صفحه اصلی</a><a href="#articles">مقالات</a><a href="#portfolio">نمونه‌کارها</a><a href="#contact">راه‌های ارتباطی</a><a href="#about">درباره ما</a></nav>
+<div class="header-end"><a class="btn" href="https://t.me/+989965766052" target="_blank" rel="noopener">ارتباط سریع در تلگرام</a></div></div>
+<p class="copy">© YESOROUSH — تمامی حقوق محفوظ است.</p>
+</div></footer>
+
+<script>
+document.querySelectorAll('.acc-item button').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var item=btn.parentElement, wasOpen=item.classList.contains('open');
+    document.querySelectorAll('.acc-item').forEach(function(i){
+      i.classList.remove('open');
+      i.querySelector('button').setAttribute('aria-expanded','false');
+      i.querySelector('.icon').textContent='+';
+    });
+    if(!wasOpen){item.classList.add('open');btn.setAttribute('aria-expanded','true');
+      item.querySelector('.icon').textContent='−';}
+  });
+});
+</script>
 </body>
 </html>
