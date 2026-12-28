@@ -318,7 +318,7 @@ if(saved==='en')setLang('en');
         var desc=strip(it.description||'');
         if(desc.length>95)desc=desc.slice(0,95)+'…';
         var words=strip(it.content||it.description||'').split(' ').length;
-        var mins=Math.max(1,Math.round(words/200));
+        var mins=Math.max(1,Math.round(words/265));
         var label=fa?('◷ '+mins+' دقیقه'):('◷ '+mins+' min');
         return '<a class="row" href="'+esc(it.link)+'" target="_blank" rel="noopener">'
           +(img?'<img class="cover" src="'+esc(img)+'" alt="" loading="lazy">':'')
