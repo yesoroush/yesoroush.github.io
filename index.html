@@ -64,15 +64,12 @@ min-height:calc(100svh - 60px - 48px - 103px);display:flex;align-items:center;ju
 .diff .art img{max-height:100%;width:auto;object-fit:contain}
 .diff p{margin-top:6px}
 .about{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
-.about p{margin:24px auto 32px;max-width:560px}
-.about>div{text-align:center}
-.invite{text-align:center}
-.invite p.lead{margin-inline:auto}
+.about p{margin:24px 0 32px;max-width:560px}
 .big-card>*{min-width:0}
 .rows{min-width:0}
 .row{min-width:0}
 .row>span{min-width:0;overflow-wrap:anywhere}
-.socials{max-width:100%;margin-inline:auto}
+.socials{max-width:100%}
 .photo{width:min(440px,100%);aspect-ratio:1;object-position:center 18%;border-radius:50%;margin-inline:auto;object-fit:cover;
 border:2px solid rgba(20,200,180,.6);box-shadow:0 0 60px rgba(20,200,180,.22),0 0 120px rgba(58,102,240,.18)}
 .big-card{background:linear-gradient(#111213,#111213) padding-box,var(--grad) border-box;
@@ -154,6 +151,9 @@ footer{border-top:1px solid var(--border);padding:44px 0 36px;margin-top:40px}
  .tl::before{inset-inline-start:-48px}
 }
 @media(max-width:640px){
+ .about>div,.invite{text-align:center}
+ .about p,.invite p.lead{margin-inline:auto}
+ .socials{margin-inline:auto}
  .header-in{gap:20px}
  .logo-img{height:13px}
  .hero-in{padding:64px 16px}
