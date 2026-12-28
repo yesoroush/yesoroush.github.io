@@ -73,7 +73,7 @@ min-height:calc(100svh - 60px - 48px - 103px);display:flex;align-items:center;ju
 .photo{width:min(440px,100%);aspect-ratio:1;object-position:center 18%;border-radius:50%;margin-inline:auto;object-fit:cover;
 border:2px solid rgba(20,200,180,.6);box-shadow:0 0 60px rgba(20,200,180,.22),0 0 120px rgba(58,102,240,.18)}
 .big-card{background:linear-gradient(#111213,#111213) padding-box,var(--grad) border-box;
-border:1px solid transparent;border-radius:28px;padding:48px;display:grid;grid-template-columns:42% 58%;gap:48px;align-items:center}
+border:1px solid transparent;border-radius:28px;padding:48px;display:grid;grid-template-columns:42fr 58fr;gap:48px;align-items:center}
 .big-card p.lead{margin:20px 0 32px;max-width:460px}
 .rows{display:flex;flex-direction:column;gap:16px}
 .row{display:flex;align-items:center;gap:20px;background:#161718;border:1px solid var(--border);
@@ -127,7 +127,7 @@ summary::after{content:"+";margin-inline-start:auto;width:36px;height:36px;flex:
 border:1px solid var(--border);border-radius:50%;color:var(--teal);font-size:20px}
 details[open] summary::after{content:"−"}
 details p{padding:0 24px 22px}
-.contact .big-card{grid-template-columns:45% 55%}
+.contact .big-card{grid-template-columns:45fr 55fr}
 .route .ic{width:52px;height:52px;flex:none;border-radius:50%;object-fit:cover;background:#fff}
 .route.pref{border:2px solid var(--teal);box-shadow:0 0 22px rgba(58,102,240,.3);position:relative}
 .route.pref .badge{position:absolute;top:-12px;inset-inline-start:24px;background:#1c2a45;color:#cfe;
