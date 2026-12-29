@@ -128,7 +128,7 @@ details[open]{border-color:rgba(20,200,180,.5);box-shadow:0 0 22px rgba(58,102,2
 summary{display:flex;align-items:center;gap:16px;cursor:pointer;list-style:none;padding:20px 24px;
 font-weight:700;font-size:17px;min-height:64px}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"⌄";transition:transform .35s ease;margin-inline-start:auto;width:36px;height:36px;flex:none;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;line-height:1;
+summary::after{content:"";transition:transform .35s ease;background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2314C8B4' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><path d='M5 9l7 7 7-7'/></svg>");background-repeat:no-repeat;background-position:center;background-size:18px 18px;margin-inline-start:auto;width:36px;height:36px;flex:none;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;line-height:1;
 border:1px solid var(--border);border-radius:50%;color:var(--teal);font-size:20px}
 details[open] summary::after{transform:rotate(180deg)}
 details p{padding:0 24px 22px;overflow:hidden}
