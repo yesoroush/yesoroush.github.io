@@ -410,7 +410,7 @@ document.querySelectorAll('.modal').forEach(function(m){
         if(desc.length>95)desc=desc.slice(0,95)+'…';
         var words=strip(it.content||it.description||'').split(' ').length;
         var mins=Math.max(1,Math.round(words/265));
-        var label=fa?(mins+' دقیقه'):(mins+' min');
+        var label=fa?(String(mins).replace(/[0-9]/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'[d];})+' دقیقه'):(mins+' min');
         return '<a class="row" href="'+esc(it.link)+'" target="_blank" rel="noopener">'
           +'<span class="cover-wrap">'+(img?'<img class="cover" src="'+esc(img)+'" alt="" loading="lazy">':'')+'<span class="mins"><svg viewBox="0 0 24 24" fill="none" stroke="#00A693" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="mins-t">'+label+'</span></span></span>'
           +'<span><h3>'+esc(it.title)+'</h3><span class="why">'+esc(desc)+'</span>'
