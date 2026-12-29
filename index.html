@@ -143,11 +143,13 @@ font-size:12px;padding:0 10px;border-radius:6px}
 .socials svg{width:22px;height:22px}
 .modal{position:fixed;inset:0;z-index:80;background:rgba(5,6,7,.72);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:20px}
 .modal[hidden]{display:none}
-.modal-card{position:relative;width:100%;max-width:580px;background:#161718;border:1px solid var(--border);border-radius:28px;padding:32px 36px}
-.modal-card .rows{gap:12px}
-.modal-card .row{padding:14px 20px}
+.modal-card{position:relative;width:100%;max-width:580px;max-height:calc(100vh - 40px);overflow:auto;scrollbar-width:none;background:#161718;border:1px solid var(--border);border-radius:28px;padding:28px 36px}
+.modal-card::-webkit-scrollbar{display:none}
+.modal-card .rows{gap:10px}
+.modal-card .row{padding:10px 18px}
+.modal-card .chan-ic{width:44px;height:44px}
 .modal-card h2{padding-inline-end:52px}
-.modal-card h2{font-size:30px}
+.modal-card h2{font-size:26px}
 .modal-card .lead{margin:12px 0 22px}
 .modal-card .chan-ic img,.modal-card .chan-ic svg{width:26px;height:26px;object-fit:contain}
 @keyframes sheetUp{from{transform:translateY(100%)}to{transform:translateY(0)}}
